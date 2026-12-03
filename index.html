@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f7f5ef">
+    <meta name="description" content="Discover the best neighborhood restaurants and get the good stuff delivered with Crave.">
+    <title>Crave — A better way to eat in</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body class="flow-page">
+    <section class="flow-screen welcome-screen" id="welcome-screen" aria-labelledby="welcome-title">
+      <header class="welcome-header">
+        <a class="brand" href="#welcome-screen" aria-label="Crave home"><span class="brand-mark" aria-hidden="true">c.</span> crave<span class="brand-dot">.</span></a>
+        <nav class="welcome-nav" aria-label="Main navigation">
+          <a href="#discovery-screen">Explore restaurants</a>
+          <a class="welcome-login" href="#login-screen">Log in <span aria-hidden="true">↗</span></a>
+        </nav>
+      </header>
+      <main>
+        <div class="welcome-hero">
+          <div class="welcome-copy">
+            <p class="eyebrow"><span class="eyebrow-line"></span> YOUR NEIGHBORHOOD, DELIVERED</p>
+            <h1 id="welcome-title">Your next<br>great meal is<br><span class="headline-highlight">closer.</span></h1>
+            <p class="welcome-description">Discover the local spots everyone loves. Fresh, feel-good food, delivered right to your door.</p>
+            <div class="welcome-actions">
+              <a class="button button-orange welcome-cta" href="#login-screen">Get started <span aria-hidden="true">→</span></a>
+              <a class="welcome-explore" href="#discovery-screen">Explore as a guest <span aria-hidden="true">↗</span></a>
+            </div>
+            <div class="welcome-proof"><div class="proof-avatars" aria-hidden="true"><span>J</span><span>M</span><span>A</span></div><p><strong>Good food, good company.</strong><br><span>Join your neighborhood table.</span></p></div>
+          </div>
+          <div class="welcome-visual">
+            <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1200&q=85" alt="A table filled with colorful fresh dishes" fetchpriority="high">
+            <div class="welcome-badge"><span aria-hidden="true">✦</span><strong>Made fresh.</strong><small>Delivered with love.</small></div>
+            <div class="welcome-note">A LITTLE MORE<br>JOY IN EVERY BITE</div>
+          </div>
+          <div class="welcome-bottom"><span>01 — GOOD FOOD</span><span>02 — LOCAL LOVE</span><span>03 — AT YOUR DOOR</span></div>
+        </div>
+      </main>
+    </section>
+
+    <section class="flow-screen login-page" id="login-screen" aria-labelledby="login-title">
+      <header class="login-header">
+        <a class="brand" href="#welcome-screen" aria-label="Crave home"><span class="brand-mark" aria-hidden="true">c.</span> crave<span class="brand-dot">.</span></a>
+        <a class="login-help" href="#discovery-screen">Need a peek? <strong>Browse as guest</strong> <span aria-hidden="true">↗</span></a>
+      </header>
+      <main class="login-layout">
+        <section class="login-story" aria-label="Why Crave">
+          <div class="login-story-copy">
+            <p class="eyebrow">GOOD FOOD, GOOD MOOD</p>
+            <h1>Come hungry.<br><em>Leave happy.</em></h1>
+            <p>Your favorite neighborhood places are just a few clicks away.</p>
+            <div class="login-food-image">
+              <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=85" alt="A colorful spread of fresh food" loading="lazy">
+              <span>Fresh picks from around the block <b>✳</b></span>
+            </div>
+          </div>
+        </section>
+        <section class="login-panel" aria-labelledby="login-title">
+          <div class="login-card">
+            <p class="eyebrow">YOUR TABLE IS WAITING</p>
+            <h2 id="login-title">Welcome back.</h2>
+            <p class="login-subtitle">Enter any valid email and password to continue through this front-end demo.</p>
+            <form class="login-form" action="#discovery-screen" method="get">
+              <label for="login-email">Email address</label>
+              <input id="login-email" type="email" placeholder="you@example.com" autocomplete="email" required>
+              <div class="password-label"><label for="login-password">Password</label><a href="#login-note">Forgot password?</a></div>
+              <div class="password-field">
+                <input id="login-password" type="password" placeholder="Enter your password" autocomplete="current-password" minlength="4" required>
+              </div>
+              <button class="button button-dark login-submit" type="submit">Continue to Crave <span aria-hidden="true">→</span></button>
+            </form>
+            <div class="login-divider"><span>OR</span></div>
+            <a class="guest-button" href="#discovery-screen">Continue as guest <span aria-hidden="true">↗</span></a>
+            <p class="demo-note" id="login-note">Demo only: fields are not submitted, stored, or checked against an account.</p>
+            <p class="signup-note">New to Crave? <a href="#discovery-screen">Explore without an account</a></p>
+          </div>
+        </section>
+      </main>
+    </section>
+
+    <section class="flow-screen discovery-page" id="discovery-screen" aria-label="Crave food delivery app">
+    <header class="site-header">
+      <nav class="nav-wrap" aria-label="Main navigation">
+        <a class="brand" href="#welcome-screen" aria-label="Crave home">
+          <span class="brand-mark" aria-hidden="true">c.</span>
+          crave<span class="brand-dot">.</span>
+        </a>
+        <div class="nav-links">
+          <a class="nav-link active" href="#restaurants">Discover</a>
+          <a class="nav-link" href="#categories">Our menu</a>
+          <a class="nav-link" href="#about">About us</a>
+        </div>
+        <div class="nav-actions">
+          <a class="login-link" href="#login-screen">Log in</a>
+          <a class="button button-dark nav-cta" href="#restaurants">Start an order <span aria-hidden="true">↗</span></a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> YOUR NEIGHBORHOOD, DELIVERED</p>
+          <h1>Good food.<br>Good <span class="headline-highlight">mood.</span></h1>
+          <p class="hero-description">The best bites from your favorite local spots, brought straight to your door.</p>
+          <form class="delivery-form" id="delivery-form" action="#restaurants">
+            <label class="sr-only" for="delivery-address">Enter your delivery address</label>
+            <span class="pin-icon" aria-hidden="true">⌖</span>
+            <input id="delivery-address" type="text" placeholder="Enter your delivery address" autocomplete="street-address" required>
+            <button class="button button-orange" type="submit">Find food <span aria-hidden="true">→</span></button>
+          </form>
+          <p class="hero-note"><span class="tiny-spark" aria-hidden="true">✦</span> Free delivery on your first order over $20 · Demo only, address isn't saved</p>
+        </div>
+        <div class="hero-art">
+          <div class="hero-sticker sticker-top">MADE FRESH<br>JUST FOR YOU <span aria-hidden="true">✳</span></div>
+          <img class="hero-image" src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=1200&q=85" alt="Freshly baked pizza topped with basil and tomatoes">
+          <div class="floating-rating">
+            <span class="rating-icon" aria-hidden="true">★</span>
+            <span><strong>4.9</strong><small>on the menu</small></span>
+          </div>
+          <div class="hero-sticker sticker-bottom"><span aria-hidden="true">↗</span> 30 MIN<br>OR LESS</div>
+          <span class="art-spark spark-one" aria-hidden="true">✳</span>
+          <span class="art-spark spark-two" aria-hidden="true">✦</span>
+        </div>
+        <div class="hero-scroll"><span></span> SCROLL TO EXPLORE</div>
+      </section>
+
+      <section class="category-section section-wrap" id="categories" aria-labelledby="categories-title">
+        <form class="category-filter">
+          <fieldset class="category-fieldset">
+            <legend class="sr-only">Filter restaurants by cuisine</legend>
+            <input class="filter-input" type="radio" name="category" id="filter-all" checked>
+            <input class="filter-input" type="radio" name="category" id="filter-burgers">
+            <input class="filter-input" type="radio" name="category" id="filter-pizza">
+            <input class="filter-input" type="radio" name="category" id="filter-healthy">
+            <input class="filter-input" type="radio" name="category" id="filter-noodles">
+            <input class="filter-input" type="radio" name="category" id="filter-mexican">
+            <input class="filter-input" type="radio" name="category" id="filter-dessert">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">WHAT ARE YOU CRAVING?</p>
+                <h2 id="categories-title">A little bit of <em>everything.</em></h2>
+              </div>
+              <label class="text-link" for="filter-all">View all categories <span aria-hidden="true">↗</span></label>
+            </div>
+            <ul class="category-list">
+              <li><label class="category-card" for="filter-burgers"><span class="category-emoji">🍔</span><span>Burgers</span><small>12 places</small></label></li>
+              <li><label class="category-card" for="filter-pizza"><span class="category-emoji">🍕</span><span>Pizza</span><small>8 places</small></label></li>
+              <li><label class="category-card" for="filter-healthy"><span class="category-emoji">🥗</span><span>Healthy</span><small>9 places</small></label></li>
+              <li><label class="category-card" for="filter-noodles"><span class="category-emoji">🍜</span><span>Noodles</span><small>6 places</small></label></li>
+              <li><label class="category-card" for="filter-mexican"><span class="category-emoji">🌮</span><span>Mexican</span><small>7 places</small></label></li>
+              <li><label class="category-card" for="filter-dessert"><span class="category-emoji">🍰</span><span>Dessert</span><small>11 places</small></label></li>
+            </ul>
+          </fieldset>
+        </form>
+      </section>
+
+      <section class="restaurants-section" id="restaurants" aria-labelledby="restaurants-title">
+        <div class="section-wrap">
+          <div class="section-heading restaurant-heading">
+            <div>
+              <p class="eyebrow">THE GOOD STUFF</p>
+              <h2 id="restaurants-title">Local favorites, <em>for a reason.</em><span class="filter-heading" id="active-filter" aria-live="polite"></span></h2>
+            </div>
+            <div class="carousel-controls" aria-label="Restaurant list controls">
+              <a class="circle-control" href="#restaurant-slide-1" aria-label="Previous restaurant slide">←</a>
+              <a class="circle-control control-dark" href="#restaurant-slide-2" aria-label="Next restaurant slide">→</a>
+            </div>
+          </div>
+          <div class="restaurant-grid" id="restaurant-grid" aria-label="Restaurants">
+            <div class="restaurant-slide" id="restaurant-slide-1">
+            <article class="restaurant-card" id="restaurant-momo" data-category="noodles">
+              <a class="restaurant-image-link" href="#contact" aria-label="View menu at Momo House">
+                <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=900&q=85" alt="Steaming bowl of ramen with fresh toppings" loading="lazy">
+                <span class="image-tag">BESTSELLER</span>
+              </a>
+              <input class="favorite-toggle" type="checkbox" id="favorite-momo">
+              <label class="heart-button" for="favorite-momo" aria-label="Save Momo House"><span aria-hidden="true">♡</span><span aria-hidden="true">♥</span></label>
+              <div class="restaurant-info">
+                <div class="restaurant-title-row"><h3>Momo House</h3><span class="restaurant-rating">★ 4.9</span></div>
+                <p>Japanese · Noodles · Comfort food</p>
+                <div class="restaurant-meta"><span>⏱ 20–30 min</span><span>·</span><span>$1.99 delivery</span></div>
+                <input class="order-toggle" type="checkbox" id="order-ramen">
+                <label class="add-to-order" for="order-ramen"><span class="add-default">Add spicy miso ramen <b>$14.50 +</b></span><span class="added-state">Added to your demo order ✓</span></label>
+              </div>
+            </article>
+            <article class="restaurant-card" id="restaurant-slice" data-category="pizza">
+              <a class="restaurant-image-link" href="#contact" aria-label="View menu at Sunday Slice">
+                <img src="https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&fit=crop&w=900&q=85" alt="Wood-fired pizza with cheese and fresh herbs" loading="lazy">
+                <span class="image-tag tag-green">LOCAL GEM</span>
+              </a>
+              <input class="favorite-toggle" type="checkbox" id="favorite-slice">
+              <label class="heart-button" for="favorite-slice" aria-label="Save Sunday Slice"><span aria-hidden="true">♡</span><span aria-hidden="true">♥</span></label>
+              <div class="restaurant-info">
+                <div class="restaurant-title-row"><h3>Sunday Slice</h3><span class="restaurant-rating">★ 4.8</span></div>
+                <p>Pizza · Italian · Vegetarian</p>
+                <div class="restaurant-meta"><span>⏱ 25–35 min</span><span>·</span><span>Free delivery</span></div>
+                <input class="order-toggle" type="checkbox" id="order-pizza">
+                <label class="add-to-order" for="order-pizza"><span class="add-default">Add margherita pizza <b>$16.00 +</b></span><span class="added-state">Added to your demo order ✓</span></label>
+              </div>
+            </article>
+            <article class="restaurant-card" id="restaurant-greenhouse" data-category="healthy">
+              <a class="restaurant-image-link" href="#contact" aria-label="View menu at Greenhouse Kitchen">
+                <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=85" alt="Colorful fresh salad bowl with vegetables and greens" loading="lazy">
+                <span class="image-tag tag-orange">FRESH PICK</span>
+              </a>
+              <input class="favorite-toggle" type="checkbox" id="favorite-greenhouse">
+              <label class="heart-button" for="favorite-greenhouse" aria-label="Save Greenhouse Kitchen"><span aria-hidden="true">♡</span><span aria-hidden="true">♥</span></label>
+              <div class="restaurant-info">
+                <div class="restaurant-title-row"><h3>Greenhouse Kitchen</h3><span class="restaurant-rating">★ 4.9</span></div>
+                <p>Healthy · Salads · Bowls</p>
+                <div class="restaurant-meta"><span>⏱ 15–25 min</span><span>·</span><span>$0.99 delivery</span></div>
+                <input class="order-toggle" type="checkbox" id="order-bowl">
+                <label class="add-to-order" for="order-bowl"><span class="add-default">Add avocado grain bowl <b>$12.00 +</b></span><span class="added-state">Added to your demo order ✓</span></label>
+              </div>
+            </article>
+            </div>
+            <div class="restaurant-slide" id="restaurant-slide-2">
+            <article class="restaurant-card" id="restaurant-smash" data-category="burgers">
+              <a class="restaurant-image-link" href="#contact" aria-label="View menu at Smash Society">
+                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=85" alt="Juicy cheeseburger stacked with lettuce and tomato" loading="lazy">
+                <span class="image-tag">CROWD FAVORITE</span>
+              </a>
+              <input class="favorite-toggle" type="checkbox" id="favorite-smash">
+              <label class="heart-button" for="favorite-smash" aria-label="Save Smash Society"><span aria-hidden="true">♡</span><span aria-hidden="true">♥</span></label>
+              <div class="restaurant-info">
+                <div class="restaurant-title-row"><h3>Smash Society</h3><span class="restaurant-rating">★ 4.8</span></div>
+                <p>Burgers · American · Fries</p>
+                <div class="restaurant-meta"><span>⏱ 20–30 min</span><span>·</span><span>$1.49 delivery</span></div>
+                <input class="order-toggle" type="checkbox" id="order-burger">
+                <label class="add-to-order" for="order-burger"><span class="add-default">Add double smash burger <b>$13.50 +</b></span><span class="added-state">Added to your demo order ✓</span></label>
+              </div>
+            </article>
+            <article class="restaurant-card" id="restaurant-taco" data-category="mexican">
+              <a class="restaurant-image-link" href="#contact" aria-label="View menu at Taco Tuesday">
+                <img src="https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?auto=format&fit=crop&w=900&q=85" alt="Fresh tacos topped with herbs and lime" loading="lazy">
+                <span class="image-tag tag-green">LOCAL GEM</span>
+              </a>
+              <input class="favorite-toggle" type="checkbox" id="favorite-taco">
+              <label class="heart-button" for="favorite-taco" aria-label="Save Taco Tuesday"><span aria-hidden="true">♡</span><span aria-hidden="true">♥</span></label>
+              <div class="restaurant-info">
+                <div class="restaurant-title-row"><h3>Taco Tuesday</h3><span class="restaurant-rating">★ 4.9</span></div>
+                <p>Mexican · Tacos · Street food</p>
+                <div class="restaurant-meta"><span>⏱ 15–25 min</span><span>·</span><span>Free delivery</span></div>
+                <input class="order-toggle" type="checkbox" id="order-taco">
+                <label class="add-to-order" for="order-taco"><span class="add-default">Add crispy fish tacos <b>$14.00 +</b></span><span class="added-state">Added to your demo order ✓</span></label>
+              </div>
+            </article>
+            <article class="restaurant-card" id="restaurant-sugar" data-category="dessert">
+              <a class="restaurant-image-link" href="#contact" aria-label="View menu at Sugar &amp; Crumb">
+                <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=900&q=85" alt="Layered chocolate cake with glossy frosting" loading="lazy">
+                <span class="image-tag tag-orange">SWEET TREAT</span>
+              </a>
+              <input class="favorite-toggle" type="checkbox" id="favorite-sugar">
+              <label class="heart-button" for="favorite-sugar" aria-label="Save Sugar &amp; Crumb"><span aria-hidden="true">♡</span><span aria-hidden="true">♥</span></label>
+              <div class="restaurant-info">
+                <div class="restaurant-title-row"><h3>Sugar &amp; Crumb</h3><span class="restaurant-rating">★ 4.9</span></div>
+                <p>Dessert · Bakery · Cakes</p>
+                <div class="restaurant-meta"><span>⏱ 20–30 min</span><span>·</span><span>$0.99 delivery</span></div>
+                <input class="order-toggle" type="checkbox" id="order-cake">
+                <label class="add-to-order" for="order-cake"><span class="add-default">Add cake slice <b>$8.50 +</b></span><span class="added-state">Added to your demo order ✓</span></label>
+              </div>
+            </article>
+            </div>
+          </div>
+          <a class="button button-outline browse-button" href="#contact">Browse all restaurants <span aria-hidden="true">→</span></a>
+        </div>
+      </section>
+
+      <section class="quote-section" id="about">
+        <div class="quote-inner">
+          <span class="quote-mark" aria-hidden="true">“</span>
+          <blockquote>Finally, delivery that feels like it came from a friend’s kitchen.</blockquote>
+          <div class="quote-byline"><div class="avatar-stack" aria-hidden="true"><span>J</span><span>M</span><span>A</span></div><p><strong>Loved by your neighbors</strong><br><span>4.9/5 average customer rating</span></p></div>
+          <span class="quote-decoration" aria-hidden="true">✳</span>
+        </div>
+      </section>
+
+      <section class="contact-section section-wrap" id="contact">
+        <div class="contact-copy">
+          <p class="eyebrow">LET'S MAKE IT A REGULAR THING</p>
+          <h2>Hungry for<br><em>something good?</em></h2>
+          <p>Get the latest neighborhood finds and little treats, straight to your inbox.</p>
+          <ul class="contact-perks">
+            <li><span aria-hidden="true">✓</span> New spots worth knowing</li>
+            <li><span aria-hidden="true">✓</span> The occasional free delivery</li>
+          </ul>
+        </div>
+        <form class="contact-form" action="#contact" method="get">
+          <label for="contact-name">Your name</label>
+          <input id="contact-name" type="text" placeholder="e.g. Jamie Parker" autocomplete="name" required>
+          <label for="contact-email">Email address</label>
+          <input id="contact-email" type="email" placeholder="you@example.com" autocomplete="email" required>
+          <button class="button button-orange form-button" type="submit">Preview signup <span aria-hidden="true">→</span></button>
+          <p class="form-note">Static demo form — no details are sent or saved.</p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <a class="brand brand-light" href="#home"><span class="brand-mark" aria-hidden="true">c.</span> crave<span class="brand-dot">.</span></a>
+          <p>Good food brings us together.<br>We just bring it to you.</p>
+        </div>
+        <div class="footer-column"><h2>Explore</h2><ul><li><a href="#restaurants">Restaurants</a></li><li><a href="#categories">Categories</a></li><li><a href="#about">Our story</a></li></ul></div>
+        <div class="footer-column"><h2>Say hello</h2><ul><li><a href="#contact">Contact us</a></li><li><a href="#contact">Become a partner</a></li><li><a href="#contact">Join the team</a></li></ul></div>
+        <a class="back-top" href="#home" aria-label="Back to top">↑</a>
+      </div>
+      <div class="footer-bottom"><span>© 2025 Crave. Made with appetite.</span><div><a href="#contact">Privacy</a><a href="#contact">Terms</a><a href="#contact">Instagram ↗</a></div></div>
+    </footer>
+    </section>
+  </body>
+</html>
